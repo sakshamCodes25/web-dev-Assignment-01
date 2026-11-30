@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakacham Raj - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header id="top">
+        <div class="nav-title">My Portfolio</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="profile-container">
+
+            <img src="WhatsApp Image 2026-10-19 at 10.41.39 PM.jpeg" alt="Sakacham Raj" class="profile-pic">
+        </div>
+        <div class="about-content">
+            <p>Hello! I am Sakacham Raj. I am 19 years old from Bihar. Currently pursuing a B.Tech in Computer Science
+                and Engineering (CSE) at K.R. Mangalam University. I am a passionate coder interested in building
+                modern, user-friendly, and responsive websites[cite: 1]. My interests include Web Development, UI/UX,
+                and programming, and my hobbies include playing Valorant, chess, and reading books.</p>
+        </div>
+    </section>
+
+    <!-- My Skills Section -->
+    <section id="skills" class="section">
+        <h2>My Skills</h2>
+        <table class="styled-table">
+            <thead>
+                <tr>
+                    <th>Skill</th>
+                    <th>Level</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Beginner</td>
+                </tr>
+                <tr>
+                    <td>UI / UX Design</td>
+                    <td>Learning</td>
+                </tr>
+                <tr>
+                    <td>Programming (C / C++)</td>
+                    <td>Beginner</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- My Projects Section -->
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>A simple HTML & CSS webpage.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>Another awesome mini project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Me Section -->
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <form class="contact-form" action="#" method="post">
+            <table class="form-table">
+                <tr>
+                    <td class="label-cell"><label for="name">Name:</label></td>
+                    <td><input type="text" id="name" name="name" placeholder="Enter your name" required></td>
+                </tr>
+                <tr>
+                    <td class="label-cell"><label for="email">Email:</label></td>
+                    <td><input type="email" id="email" name="email" placeholder="Enter your email" required></td>
+                </tr>
+                <tr>
+                    <td class="label-cell"><label for="message">Message:</label></td>
+                    <td><textarea id="message" name="message" rows="3" placeholder="Write your message"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="submit-cell">
+                        <button type="submit" class="btn-send">Send</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </section>
+
+    <!-- Footer with Back to Top Button -->
+    <footer class="footer-container">
+        <a href="#top" class="btn-back-top"> Back to Top</a>
+    </footer>
+
+</body>
+
+</html>
